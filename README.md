@@ -53,8 +53,8 @@
 </p> -->
 <p align="center">
   <a href="https://github.com/Anasiddiqui29/Melodify">
-    <img src="https://socialify.git.ci/Anasiddiqui29/Melodify/image?description=1&font=Inter&language=1&name=1&owner=1&pattern=Solid&theme=Dark" alt="Melodify" width="48%" />
+    <img src="./assets/melodify-card.svg" alt="Melodify" width="48%" />
   </a>  <a href="https://github.com/Anasiddiqui29/Online-Food-Ordering-System">
-    <img src="https://socialify.git.ci/Anasiddiqui29/Online-Food-Ordering-System/image?description=1&font=Inter&language=1&name=1&owner=1&pattern=Solid&theme=Dark" alt="Online-Food-Ordering-System" width="48%" />
+    <img src="./assets/food-card.svg" alt="Online-Food-Ordering-System" width="48%" />
   </a>
 </p>
