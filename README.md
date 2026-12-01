@@ -45,9 +45,9 @@
 
 <p align="center">
   <a href="https://github.com/YOUR_GITHUB_USERNAME/REPO_ONE">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Anasiddiqui29&repo=Melodify&theme=bear&show_icons=true&border_color=EFBF04&border_radius=30" alt="REPO_ONE"/>
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Anasiddiqui29&repo=Melodify&theme=bear&show_icons=true&border_color=EFBF04&border_radius=30" alt="Melodify"/>
   </a>
   <a href="https://github.com/YOUR_GITHUB_USERNAME/REPO_TWO">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Anasiddiqui29&repo=Online-Food-Ordering-System&theme=bear&show_icons=true&border_color=EFBF04&border_radius=30" alt="REPO_TWO"/>
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Anasiddiqui29&repo=Online-Food-Ordering-System&theme=bear&show_icons=true&border_color=EFBF04&border_radius=30" alt="Online-Food-Ordering-System"/>
   </a>
 </p>
