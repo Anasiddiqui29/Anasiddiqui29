@@ -43,11 +43,28 @@
 
 ## Some of my Work
 
-<p align="center">
+<!-- <p align="center">
   <a href="https://github.com/Anasiddiqui29/Melodify">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=Anasiddiqui29&repo=Melodify&theme=bear&show_icons=true&border_color=EFBF04&border_radius=30" alt="Melodify"/>
   </a>
   <a href="https://github.com/Anasiddiqui29/Online-Food-Ordering-System">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=Anasiddiqui29&repo=Online-Food-Ordering-System&theme=bear&show_icons=true&border_color=EFBF04&border_radius=30" alt="Online-Food-Ordering-System"/>
   </a>
-</p>
+</p> -->
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <h3><a href="https://github.com/Anasiddiqui29/Melodify">Melodify</a></h3>
+      <a href="https://github.com/Anasiddiqui29/Melodify">
+        <img src="https://img.shields.io/github/stars/Anasiddiqui29/Melodify?style=for-the-badge&color=EFBF04&logo=github" alt="Stars"/>
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <h3><a href="https://github.com/Anasiddiqui29/Online-Food-Ordering-System">Online-Food-Ordering-System</a></h3>
+      <a href="https://github.com/Anasiddiqui29/Online-Food-Ordering-System">
+        <img src="https://img.shields.io/github/stars/Anasiddiqui29/Online-Food-Ordering-System?style=for-the-badge&color=EFBF04&logo=github" alt="Stars"/>
+      </a>
+    </td>
+  </tr>
+</table>
