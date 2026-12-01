@@ -51,10 +51,25 @@
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=Anasiddiqui29&repo=Online-Food-Ordering-System&theme=bear&show_icons=true&border_color=EFBF04&border_radius=30" alt="Online-Food-Ordering-System"/>
   </a>
 </p> -->
-<p align="center">
-  <a href="https://github.com/Anasiddiqui29/Melodify">
-    <img src="./assets/melodify-card.svg" alt="Melodify" width="48%" />
-  </a>  <a href="https://github.com/Anasiddiqui29/Online-Food-Ordering-System">
-    <img src="./assets/food-card.svg" alt="Online-Food-Ordering-System" width="48%" />
-  </a>
-</p>
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/Anasiddiqui29/Melodify">
+        <img src="https://socialify.git.ci/Anasiddiqui29/Melodify/image?description=1&font=Plus%20Jakarta%20Sans&language=1&name=1&pattern=Signal&theme=Dark" alt="Melodify" width="100%" />
+      </a>
+      <br /><br />
+      <a href="https://github.com/Anasiddiqui29/Melodify">
+        <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Melodify" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/Anasiddiqui29/Online-Food-Ordering-System">
+        <img src="https://socialify.git.ci/Anasiddiqui29/Online-Food-Ordering-System/image?description=1&font=Plus%20Jakarta%20Sans&language=1&name=1&pattern=Signal&theme=Dark" alt="Online-Food-Ordering-System" width="100%" />
+      </a>
+      <br /><br />
+      <a href="https://github.com/Anasiddiqui29/Online-Food-Ordering-System">
+        <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Online Food Ordering System" />
+      </a>
+    </td>
+  </tr>
+</table>
